@@ -33,7 +33,7 @@ return {
 
       -- Mason installs servers; mason-lspconfig auto-enables them
       require("mason-lspconfig").setup({
-        ensure_installed = { "lua_ls" }, -- add more: "pyright", "ts_ls", "gopls", "rust_analyzer"
+        ensure_installed = { "lua_ls", "clangd" }, -- add more: "pyright", "ts_ls", "gopls", "rust_analyzer"
         automatic_enable = true,
       })
 
